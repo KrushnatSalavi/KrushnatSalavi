@@ -33,7 +33,7 @@
 
 ```yaml
 name: Krushnat Salavi
-role: MERN Stack Developer
+role:  Junior Full Stack Developer
 status: BCA Student
 focus:
   - Building end-to-end web applications with MongoDB, Express, React & Node.js
@@ -43,7 +43,7 @@ focus:
 philosophy: "Learning deeply, not blindly."
 ```
 
-I'm a BCA student and full-stack developer specializing in the **MERN stack**, building real-world web applications from database schema to pixel-perfect UI. I care about clean component architecture, efficient API design, and performant, secure backends. My work spans building RESTful APIs with Node.js/Express, designing MongoDB schemas, and crafting fast, responsive React interfaces — always with scalability and maintainability as first-class citizens.
+I'm a BCA student and full-stack developer specializing in the **Full stack**, building real-world web applications from database schema to pixel-perfect UI. I care about clean component architecture, efficient API design, and performant, secure backends. My work spans building RESTful APIs with Node.js/Express, designing MongoDB schemas, and crafting fast, responsive React interfaces — always with scalability and maintainability as first-class citizens.
 
 **🎯 Open To:** Full-Stack Developer (MERN) roles &nbsp;•&nbsp; Frontend Engineering roles &nbsp;•&nbsp; Backend/API Engineering roles &nbsp;•&nbsp; Internship opportunities &nbsp;•&nbsp; Open-source collaboration
 
@@ -73,7 +73,7 @@ I'm a BCA student and full-stack developer specializing in the **MERN stack**, b
 
 ---
 
-## 🌐 MERN Stack Expertise
+## 🌐 Full Stack Expertise
 
 <div align="center">
 
@@ -299,7 +299,7 @@ open_to:
 
 <div align="center">
 
-*"Building real-world MERN applications. Learning deeply, not blindly."*
+*"Building real-world applications. Learning deeply, not blindly."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=150&section=footer" width="100%"/>
 
